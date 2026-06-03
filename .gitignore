@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Resume PDFs (personal/private data)
+resume/
+
+# Runtime generated files
+Data/speech.mp3
+Data/Voice.html
+Data/Chatlog.json
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Draft / old files
+UNIMPORTANT/
